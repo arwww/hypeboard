@@ -1,7 +1,7 @@
 {
   "symbol": "RIOT",
   "company_name": "Riot Platforms",
-  "generated_at": "2026-12-18T01:44:06.961396Z",
+  "generated_at": "2026-12-19T01:39:29.668648Z",
   "score_version": "1.0.0",
   "points": [
     {
@@ -3208,12 +3208,12 @@
       "volume_ratio_30d": 0.5,
       "wikipedia_pageviews": null,
       "wikipedia_change_pct": null,
-      "short_volume_ratio": 0.5115,
+      "short_volume_ratio": 0.5167,
       "attention_score": null,
       "trading_score": 26.3,
-      "retail_proxy_score": 35.8,
+      "retail_proxy_score": 34.6,
       "impact_score": 74.7,
-      "hype_score": 36.8,
+      "hype_score": 36.5,
       "confidence_score": 62.1,
       "data_status": "cached"
     },
@@ -3233,6 +3233,23 @@
       "hype_score": null,
       "confidence_score": null,
       "data_status": "partial"
+    },
+    {
+      "date": "2026-12-18",
+      "price": null,
+      "daily_return_pct": null,
+      "volume": null,
+      "volume_ratio_30d": null,
+      "wikipedia_pageviews": null,
+      "wikipedia_change_pct": null,
+      "short_volume_ratio": 0.5167,
+      "attention_score": null,
+      "trading_score": null,
+      "retail_proxy_score": null,
+      "impact_score": null,
+      "hype_score": null,
+      "confidence_score": null,
+      "data_status": "partial"
     }
   ],
   "sources": [
@@ -3240,7 +3257,7 @@
       "source": "market_data",
       "status": "cached",
       "last_observation_at": "2026-12-16",
-      "retrieved_at": "2026-12-18T01:44:06.961396Z",
+      "retrieved_at": "2026-12-19T01:39:29.668648Z",
       "records": 4590,
       "symbols_updated": 30,
       "error": "Price repair (repair=True) requires scikit-learn. Install with: pip install 'yfinance[repair]'",
@@ -3249,19 +3266,19 @@
     {
       "source": "wikipedia",
       "status": "partial",
-      "last_observation_at": "2026-12-16",
-      "retrieved_at": "2026-12-18T01:44:06.961396Z",
-      "records": 1547,
-      "symbols_updated": 13,
+      "last_observation_at": "2026-12-17",
+      "retrieved_at": "2026-12-19T01:39:29.668648Z",
+      "records": 2261,
+      "symbols_updated": 19,
       "error": "AMZN: wikipedia request failed: retryable response 429; COIN: wikipedia request failed: retryable response 429; MSTR: wikipedia request failed: retryable response 429; RIVN: wikipedia request failed: retryable response 429; SOFI: wikipedia request failed: retryable response 429; NFLX: wikipedia request failed: retryable response 429; INTC: wikipedia request failed: retryable response 429; BABA: wikipedia request failed: retryable response 429",
       "delay_note": "Daily Wikimedia Pageviews; the newest complete UTC day can arrive with a short delay."
     },
     {
       "source": "finra_short_volume",
       "status": "fresh",
-      "last_observation_at": "2026-12-17",
-      "retrieved_at": "2026-12-18T01:44:06.961396Z",
-      "records": 990,
+      "last_observation_at": "2026-12-18",
+      "retrieved_at": "2026-12-19T01:39:29.668648Z",
+      "records": 1020,
       "symbols_updated": 30,
       "error": null,
       "delay_note": "FINRA consolidated TRF/ADF daily short-sale volume, normally posted by 18:00 ET. It is off-exchange reported volume and is not short interest."
@@ -3270,7 +3287,7 @@
       "source": "social",
       "status": "unavailable",
       "last_observation_at": null,
-      "retrieved_at": "2026-12-18T01:44:06.961396Z",
+      "retrieved_at": "2026-12-19T01:39:29.668648Z",
       "records": 0,
       "symbols_updated": 0,
       "error": "no public social data endpoint configured",
