@@ -1,7 +1,7 @@
 {
   "symbol": "AMZN",
   "company_name": "Amazon",
-  "generated_at": "2027-01-01T03:12:35.456103Z",
+  "generated_at": "2027-01-02T02:54:55.490783Z",
   "score_version": "1.0.0",
   "points": [
     {
@@ -3403,6 +3403,23 @@
       "hype_score": null,
       "confidence_score": null,
       "data_status": "partial"
+    },
+    {
+      "date": "2027-01-01",
+      "price": null,
+      "daily_return_pct": null,
+      "volume": null,
+      "volume_ratio_30d": null,
+      "wikipedia_pageviews": null,
+      "wikipedia_change_pct": null,
+      "short_volume_ratio": null,
+      "attention_score": null,
+      "trading_score": null,
+      "retail_proxy_score": null,
+      "impact_score": null,
+      "hype_score": null,
+      "confidence_score": null,
+      "data_status": "unavailable"
     }
   ],
   "sources": [
@@ -3410,7 +3427,7 @@
       "source": "market_data",
       "status": "cached",
       "last_observation_at": "2026-12-16",
-      "retrieved_at": "2027-01-01T03:12:35.456103Z",
+      "retrieved_at": "2027-01-02T02:54:55.490783Z",
       "records": 4590,
       "symbols_updated": 30,
       "error": "Price repair (repair=True) requires scikit-learn. Install with: pip install 'yfinance[repair]'",
@@ -3419,18 +3436,18 @@
     {
       "source": "wikipedia",
       "status": "partial",
-      "last_observation_at": "2026-12-30",
-      "retrieved_at": "2027-01-01T03:12:35.456103Z",
-      "records": 2261,
-      "symbols_updated": 19,
-      "error": "AMZN: wikipedia request failed: retryable response 429; COIN: wikipedia request failed: retryable response 429; MSTR: wikipedia request failed: retryable response 429; RIVN: wikipedia request failed: retryable response 429; SOFI: wikipedia request failed: retryable response 429; NFLX: wikipedia request failed: retryable response 429; INTC: wikipedia request failed: retryable response 429; RIOT: wikipedia request failed: 404 Client Error: Not Found for url: https://wikimedia.org/api/rest_v1/metrics/pageviews/per-article/en.wikipedia.org/all-access/user/Riot_Platforms/daily/2026090300/2026123100",
+      "last_observation_at": "2027-01-01",
+      "retrieved_at": "2027-01-02T02:54:55.490783Z",
+      "records": 2385,
+      "symbols_updated": 20,
+      "error": "AMZN: wikipedia request failed: retryable response 429; LCID: wikipedia request failed: retryable response 429; MARA: wikipedia request failed: retryable response 429; RIOT: wikipedia request failed: retryable response 429; TSM: wikipedia request failed: retryable response 429; AVGO: wikipedia request failed: retryable response 429; SMCI: wikipedia request failed: retryable response 429; PYPL: wikipedia request failed: retryable response 429",
       "delay_note": "Daily Wikimedia Pageviews; the newest complete UTC day can arrive with a short delay."
     },
     {
       "source": "finra_short_volume",
       "status": "fresh",
       "last_observation_at": "2026-12-31",
-      "retrieved_at": "2027-01-01T03:12:35.456103Z",
+      "retrieved_at": "2027-01-02T02:54:55.490783Z",
       "records": 960,
       "symbols_updated": 30,
       "error": null,
@@ -3440,7 +3457,7 @@
       "source": "social",
       "status": "unavailable",
       "last_observation_at": null,
-      "retrieved_at": "2027-01-01T03:12:35.456103Z",
+      "retrieved_at": "2027-01-02T02:54:55.490783Z",
       "records": 0,
       "symbols_updated": 0,
       "error": "no public social data endpoint configured",
